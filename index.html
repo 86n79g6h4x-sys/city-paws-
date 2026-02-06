@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Paws Hospital | مستشفى سيتي بوز البيطري</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --main: #e67e22; --accent: #d35400; --bg: #fdfaf6; }
+        * { box-sizing: border-box; transition: 0.3s; }
+        body { font-family: 'Cairo', sans-serif; margin: 0; background: #fff; overflow-x: hidden; text-align: right; }
+        
+        nav { background: white; padding: 15px 8%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 26px; font-weight: 900; color: var(--main); }
+        .status { color: #27ae60; font-weight: bold; font-size: 0.9rem; border: 1px solid #27ae60; padding: 5px 10px; border-radius: 20px; }
+
+        .hero { 
+            height: 70vh; 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?q=80&w=1988&auto=format&fit=crop');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; padding: 20px;
+        }
+        .hero h1 { font-size: 3.5rem; margin: 0; }
+        .btn-main { background: var(--main); color: white; padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: bold; margin-top: 25px; display: inline-block; box-shadow: 0 8px 15px rgba(230, 126, 34, 0.3); }
+
+        .section { padding: 60px 8%; text-align: center; }
+        .reviews-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 40px; }
+        .rev-card { background: var(--bg); padding: 30px; border-radius: 20px; text-align: right; border-bottom: 5px solid var(--main); }
+        .rev-card i { color: #f1c40f; }
+        .rev-author { font-weight: bold; color: var(--main); display: block; margin-top: 15px; }
+
+        .info-box { background: #2c3e50; color: white; padding: 40px; border-radius: 20px; margin: 40px 8%; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center; }
+        .info-box a { color: var(--main); text-decoration: none; font-weight: bold; }
+
+        .wa-btn { position: fixed; bottom: 30px; left: 30px; background: #25d366; color: white; width: 65px; height: 65px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 35px; text-decoration: none; z-index: 1000; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+
+        @media (max-width: 768px) { .info-box { grid-template-columns: 1fr; text-align: center; } .hero h1 { font-size: 2.5rem; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">City Paws<span> Hospital</span> 🐾</div>
+        <div class="status">● مفتوح الآن (24 ساعة)</div>
+    </nav>
+
+    <section class="hero">
+        <h1>City Paws Hospital</h1>
+        <p>رعاية طبية فندقية لحيوانك الأليف على مدار الساعة</p>
+        <a href="https://wa.me/201124006615" class="btn-main">احجز موعدك الآن</a>
+    </section>
+
+    <section class="section">
+        <h2>لماذا يثق بنا أصحاب الأليفة؟ ⭐ 4.2</h2>
+        <div class="reviews-container">
+            <div class="rev-card">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <p>"The hospital is very clean and the staff and drs extremely helpful. Wonderful experience for my cat neutering."</p>
+                <span class="rev-author">- Karina McKenzie</span>
+            </div>
+            <div class="rev-card">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <p>"Overall it’s a nice service with 8 professional veterinarian doctors available 24/7."</p>
+                <span class="rev-author">- Ahmed El Faramawy</span>
+            </div>
+            <div class="rev-card">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <p>"Professional service 👌 👏. Highly recommended in Obour City."</p>
+                <span class="rev-author">- Osama Shawky</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="info-box">
+        <div>
+            <h3>📍 موقع المستشفى</h3>
+            <p>كابيتال بلازا مول، قطعة رقم 2 شارع الامام أبو حنيفة النعمان، العبور</p>
+            <a href="google.com/maps/place/City+Paws+Hospital/@30.2118957,31.4494781,15z/data=!4m10!1m2!2m1!1spet+veterinary!3m6!1s0x14581b8c2a2d3b8d:0xb765f9fa6b5dbb8f!8m2!3d30.2174585!4d31.4645271!15sCg5wZXQgdmV0ZXJpbmFyeZIBD2FuaW1hbF9ob3NwaXRhbOABAA!16s%2Fg%2F11hhpxp3y_?entry=ttu&g_ep=EgoyMDI2MDIwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank">اتجاهات الخريطة ←</a>
+        </div>
+        <div>
+            <h3>🕒 متاحون دائماً</h3>
+            <p>نعمل 24 ساعة طوال أيام الأسبوع</p>
+            <p>📞 هاتف: 01124006615</p>
+        </div>
+    </div>
+
+    <a href="https://wa.me/201124006615" class="wa-btn"><i class="fab fa-whatsapp"></i></a>
+
+    <footer style="text-align: center; padding: 30px; color: #888;">
+        © 2026 City Paws Hospital - Obour City
+    </footer>
+
+</body>
+</html>
